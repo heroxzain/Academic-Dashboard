@@ -10,7 +10,7 @@ A simple Android application featuring home-screen widget for checking your week
 
 | Main Dashboard | Home-Screen Widget |
 | :---: | :---: |
-| ![Main Dashboard](screenshots/dashboard.png) | ![Home-Screen Widget](screenshots/widget.png) |
+| ![Main Dashboard](screenshots/Dashboard.jpeg) | ![Home-Screen Widget](screenshots/Widget.jpeg) |
 
 ---
 
