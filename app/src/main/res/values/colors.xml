@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Theme (edit these to re-theme the whole app) -->
+    <color name="navy_primary">#0F2A56</color>
+    <color name="navy_primary_dark">#091C3B</color>
+    <color name="navy_secondary">#1D4E89</color>
+    <color name="navy_soft_container">#E2EAF6</color>
+
+    <!-- Cold Blue-White Surfaces -->
+    <color name="bg_cold_white">#F4F7FC</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_tint">#EDF2FA</color>
+    <color name="outline_cool">#D1DCEA</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#0F2342</color>
+    <color name="text_secondary">#4E5D78</color>
+    <color name="text_on_navy">#FFFFFF</color>
+
+    <!-- Feedback / Error -->
+    <color name="danger_red">#B93838</color>
+    <color name="danger_bg">#FDECEC</color>
+
+    <!-- Utility -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- 8 Class Slot Preset Swatches -->
+    <color name="swatch_rose">#C8466E</color>
+    <color name="swatch_green">#348450</color>
+    <color name="swatch_amber">#C77710</color>
+    <color name="swatch_indigo">#4E5BB5</color>
+    <color name="swatch_violet">#8E44B8</color>
+    <color name="swatch_teal">#0B7E80</color>
+    <color name="swatch_coral">#C95238</color>
+    <color name="swatch_taupe">#7D7063</color>
+</resources>

@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.AcademicDashboard" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/navy_primary</item>
+        <item name="colorOnPrimary">@color/text_on_navy</item>
+        <item name="colorPrimaryContainer">@color/navy_soft_container</item>
+        <item name="colorOnPrimaryContainer">@color/navy_primary_dark</item>
+        <item name="colorSecondary">@color/navy_secondary</item>
+        <item name="colorOnSecondary">@color/text_on_navy</item>
+        <item name="colorSurface">@color/surface_white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOutline">@color/outline_cool</item>
+        <item name="colorError">@color/danger_red</item>
+        <item name="android:colorBackground">@color/bg_cold_white</item>
+        <item name="android:windowBackground">@color/bg_cold_white</item>
+    </style>
+</resources>
