@@ -22,6 +22,7 @@
         android:layout_marginTop="12dp"
         android:letterSpacing="0.02"
         android:text="Academic Dashboard"
+        android:gravity="center"
         android:textColor="@color/text_on_navy"
         android:textSize="24sp"
         android:textStyle="bold" />

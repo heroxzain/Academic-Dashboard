@@ -183,6 +183,7 @@ class AddSlotActivity : AppCompatActivity() {
             instructor = etInstructor.text?.toString()?.trim().orEmpty()
         )
         db.insertSlot(slot)
+        ClassWidgetProvider.refreshAll(this)
         Toast.makeText(this, "Class added", Toast.LENGTH_SHORT).show()
         finish()
     }

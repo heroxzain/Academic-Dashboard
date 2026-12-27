@@ -59,6 +59,7 @@ class MainActivity : AppCompatActivity() {
     override fun onResume() {
         super.onResume()
         loadSlots()
+        ClassWidgetProvider.refreshAll(this)
     }
 
     private fun loadSlots() {
@@ -76,6 +77,7 @@ class MainActivity : AppCompatActivity() {
             .setNegativeButton("Cancel", null)
             .setPositiveButton("Delete") { _, _ ->
                 db.deleteSlot(slot.id)
+                ClassWidgetProvider.refreshAll(this)
                 loadSlots()
             }
             .show()

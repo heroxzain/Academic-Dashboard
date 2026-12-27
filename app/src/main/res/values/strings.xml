@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Academic Dashboard</string>
+    <string name="widget_class_desc">Weekly class schedule</string>
 </resources>

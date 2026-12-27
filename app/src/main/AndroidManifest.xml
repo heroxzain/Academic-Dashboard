@@ -32,5 +32,22 @@
         android:exported="false"
         android:windowSoftInputMode="adjustResize" />
 
+    <receiver
+        android:name=".ClassWidgetProvider"
+        android:exported="true"
+        android:label="Class">
+        <intent-filter>
+            <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+        </intent-filter>
+        <meta-data
+            android:name="android.appwidget.provider"
+            android:resource="@xml/class_widget_info" />
+    </receiver>
+
+    <service
+        android:name=".ClassWidgetService"
+        android:exported="false"
+        android:permission="android.permission.BIND_REMOTEVIEWS" />
+
 </application>
 </manifest>

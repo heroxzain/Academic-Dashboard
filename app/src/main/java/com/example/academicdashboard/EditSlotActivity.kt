@@ -216,6 +216,7 @@ class EditSlotActivity : AppCompatActivity() {
             instructor = etInstructor.text?.toString()?.trim().orEmpty()
         )
         db.updateSlot(updated)
+        ClassWidgetProvider.refreshAll(this)
         Toast.makeText(this, "Class updated", Toast.LENGTH_SHORT).show()
         finish()
     }
